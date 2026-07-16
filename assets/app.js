@@ -111,9 +111,11 @@
   };
 
   const currentSelection = () => steps[currentStep].querySelector('input[type="radio"]:checked');
+  const currentComment = () => steps[currentStep].querySelector("[data-answer-comment]")?.value.trim();
+  const currentStepAnswered = () => Boolean(currentSelection() || currentComment());
   nextButton.addEventListener("click", () => {
-    if (!currentSelection()) {
-      errorBox.textContent = "Please choose the closest answer before continuing.";
+    if (!currentStepAnswered()) {
+      errorBox.textContent = "Please choose the closest answer or add a short comment before continuing.";
       return;
     }
     currentStep += 1;
@@ -122,11 +124,12 @@
   });
   backButton.addEventListener("click", () => { currentStep = Math.max(0, currentStep - 1); updateStep(); });
   form.addEventListener("change", (event) => { if (event.target.matches('input[type="radio"]')) errorBox.textContent = ""; });
+  form.addEventListener("input", (event) => { if (event.target.matches("[data-answer-comment]")) errorBox.textContent = ""; });
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
-    if (!currentSelection()) {
-      errorBox.textContent = "Please choose the tool you would be most willing to test.";
+    if (!currentStepAnswered()) {
+      errorBox.textContent = "Please choose a tool or add a short comment about what you would test.";
       return;
     }
     submitButton.disabled = true;
