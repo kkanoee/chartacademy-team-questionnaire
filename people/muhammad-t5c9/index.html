@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="theme-color" content="#090d16">
+    <title>Quick workflow check-in — Muhammad</title>
+    <link rel="stylesheet" href="../../assets/styles.css">
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <main class="shell">
+      <header class="brandbar" aria-label="Chart Academy AI workflow check-in">
+        <a class="brand" href="../../" aria-label="Chart Academy questionnaire home">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span>CHART<span>ACADEMY</span></span>
+        </a>
+        <span class="privacy-pill"><span aria-hidden="true">●</span> Private link</span>
+      </header>
+
+      <section class="hero">
+        <p class="eyebrow">AI workflow check-in</p>
+        <h1>Hi Muhammad, help us remove <em>one bottleneck.</em></h1>
+        <p class="lede">Four quick choices. No long answers. Your input will help us test one practical tool that fits the way you already work.</p>
+        <div class="identity-row">
+          <span class="identity-chip">Chart Academy Masterclass Editor</span>
+          <span class="identity-meta">CA</span>
+          <span class="time-meta">~3 minutes</span>
+        </div>
+      </section>
+
+      <section class="questionnaire-card" aria-labelledby="form-title">
+        <div class="progress-head">
+          <div>
+            <span class="step-label" id="step-label">Question 1 of 4</span>
+            <span class="step-hint" id="step-hint">Choose the closest answer</span>
+          </div>
+          <span class="progress-percent" id="progress-percent">25%</span>
+        </div>
+        <div class="progress-track" aria-hidden="true"><span id="progress-bar"></span></div>
+
+        <form id="workflow-form" novalidate>
+          <input type="hidden" name="person" value="Muhammad">
+          <input type="hidden" name="role" value="Chart Academy Masterclass Editor">
+          <input type="hidden" name="projects" value="CA">
+          <input type="hidden" name="person_token" value="muhammad-t5c9">
+          <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off">
+
+          <fieldset class="form-step is-active" data-step="0">
+            <legend id="form-title">Which part of your work currently costs the most time or creates the most back-and-forth?</legend>
+            <div class="options" id="friction-options"></div>
+            <div class="optional-grid"><label style="grid-column: 1 / -1"><span>None of these fit? Add your own answer <small>Optional</small></span><textarea name="friction_comment" data-answer-comment rows="2" maxlength="500" placeholder="Tell us what actually takes the most time…"></textarea></label></div>
+          </fieldset>
+
+          <fieldset class="form-step" data-step="1">
+            <legend>Roughly how much time does this take in a typical week?</legend>
+            <div class="options compact-options" id="time-options"></div>
+            <div class="optional-grid"><label style="grid-column: 1 / -1"><span>Need to clarify? Add a short comment <small>Optional</small></span><textarea name="time_comment" data-answer-comment rows="2" maxlength="500" placeholder="For example: it varies depending on the week…"></textarea></label></div>
+          </fieldset>
+
+          <fieldset class="form-step" data-step="2">
+            <legend>What is usually the main reason for the delay?</legend>
+            <div class="options" id="blocker-options"></div>
+            <div class="optional-grid"><label style="grid-column: 1 / -1"><span>Different reason? Add your own answer <small>Optional</small></span><textarea name="blocker_comment" data-answer-comment rows="2" maxlength="500" placeholder="Tell us what is really causing the delay…"></textarea></label></div>
+          </fieldset>
+
+          <fieldset class="form-step" data-step="3">
+            <legend>Which small AI-assisted tool would you be most willing to test first?</legend>
+            <div class="options" id="prototype-options"></div>
+            <div class="optional-grid"><label style="grid-column: 1 / -1"><span>None of these tools feel useful? Suggest one <small>Optional</small></span><textarea name="prototype_comment" data-answer-comment rows="2" maxlength="500" placeholder="Describe the kind of help you would actually test…"></textarea></label></div>
+            <div class="optional-grid">
+              <label>
+                <span>What must always stay under human review? <small>Optional</small></span>
+                <textarea name="human_review" rows="3" maxlength="500" placeholder="A short answer is enough…"></textarea>
+              </label>
+              <label>
+                <span>Example brief, file or page <small>Optional link</small></span>
+                <input type="url" name="example_link" placeholder="https://…">
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form-error" id="form-error" role="alert" aria-live="polite"></div>
+          <div class="form-actions">
+            <button class="button button-quiet" type="button" id="back-button" hidden>Back</button>
+            <button class="button button-primary" type="button" id="next-button">Continue <span aria-hidden="true">→</span></button>
+            <button class="button button-primary" type="submit" id="submit-button" hidden>Send my answers <span aria-hidden="true">↗</span></button>
+          </div>
+        </form>
+
+        <div class="success-state" id="success-state" hidden tabindex="-1">
+          <div class="success-icon" aria-hidden="true">✓</div>
+          <p class="eyebrow">Response received</p>
+          <h2>Thank you, Muhammad.</h2>
+          <p>Your answers have been sent. We’ll use them to choose a useful first test—not to add another complicated process.</p>
+        </div>
+      </section>
+
+      <footer>
+        <span>Chart Academy · Internal workflow discovery</span>
+        <span>Your answers are used only to improve team workflows.</span>
+      </footer>
+    </main>
+    <script>window.QUESTIONNAIRE_PERSON = {"token":"muhammad-t5c9","name":"Muhammad","firstName":"Muhammad","role":"Chart Academy Masterclass Editor","projects":"CA","frictions":["Receiving complete source files and a clear masterclass brief","Preparing or checking chapters, captions and transcripts","Creating metadata, learning outcomes and lesson summaries","Handoffs and quality checks before Chart Academy publication"],"prototypes":["A Chart Academy metadata pack for every masterclass","A first draft of chapters, summary, learning outcomes and quiz","A pre-publication checker for captions, metadata and missing assets"]};</script>
+    <script src="../../config.js"></script>
+    <script src="../../assets/app.js"></script>
+  </body>
+</html>
